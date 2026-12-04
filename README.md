@@ -166,7 +166,7 @@ A Databricks data pipeline that prepares employee records for workforce and attr
 
 <div align="justify">
 
-A machine learning project that groups 4,000 music listeners into six behavioral personas based on their listening habits. It applies feature engineering and scaling before clustering, and checks that demographic attributes do not drive the resulting groups.
+A machine learning project that groups 4,000 music listeners into six behavioral personas based on their listening habits. It performs data cleaning and feature engineering before clustering, and checks that demographic attributes do not drive the resulting groups.
 
 </div>
 
