@@ -225,7 +225,7 @@ Analyzed Nobel Prize records from 1901 to 2023 to explore laureate demographics,
 
 **[Exploring NYC Public School Test Result Scores](https://github.com/clayy-esc/Exploring-NYC-Public-School-Test-Result-Scores)**
 
-<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd>
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd> <kbd>Data Visualization</kbd>
 
 <div align="justify">
 
@@ -240,7 +240,7 @@ Analyzed NYC public school SAT results by ranking schools on total scores and co
 
 **[Getting a Good Sleep at Night](https://github.com/clayy-esc/Getting-a-Good-Sleep-at-Night)**
 
-<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd> 
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd> <kbd>Data Visualization</kbd>
 
 <div align="justify">
 
@@ -257,7 +257,7 @@ Grouped health records for 374 individuals by occupation and BMI to compare slee
 
 **[Investigating Netflix Movies](https://github.com/clayy-esc/Investigating-Netflix-Movies)**
 
-<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd>
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Data Visualization</kbd>
 
 <div align="justify">
 
