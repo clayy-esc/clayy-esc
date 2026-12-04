@@ -23,14 +23,6 @@
 
 ---
 
-## `> about_`
-
-Computer Science graduate specializing in data analytics, web development, cloud services, and digital tools. Experienced in analyzing and transforming raw data into data-driven insights, designing interactive dashboards, and developing web applications deployed across multiple cloud platforms.
-
-<br>
-
----
-
 ## `> stack_`
 
 <div align="center">
@@ -83,29 +75,30 @@ Computer Science graduate specializing in data analytics, web development, cloud
 
 <table width="100%">
 <tr>
-<td width="6" bgcolor="#FFD43B">&nbsp;</td>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
-![ONGOING PROJECT 01](https://img.shields.io/badge/ONGOING-01-FFD43B?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:FFD43B&height=100&section=header&text=ONGOING%2001&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Lunar: Survey Builder Platform](https://github.com/clayy-esc/Lunar-Platform)**
-`Agentic Development · Vibe Coding · Prompt Engineering`
 
-- A vibe-coded web application for advanced data collection through an interactive survey builder with conditional logic and real-time analytics alongside shareable respondent links.
+<kbd>Agentic Development</kbd> <kbd>Vibe Coding</kbd> <kbd>Prompt Engineering</kbd>
+
+<p align="justify">
+A vibe-coded web application for advanced data collection through an interactive survey builder with conditional logic and real-time analytics alongside shareable respondent links.
+</p>
 
 </td>
-</tr>
-<tr><td colspan="2" height="8"></td></tr>
-<tr>
-<td width="6" bgcolor="#FFD43B">&nbsp;</td>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
-![ONGOING PROJECT 02](https://img.shields.io/badge/ONGOING-02-FFD43B?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:FFD43B&height=100&section=header&text=ONGOING%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Philippine Crop Production and Climate Risk Lakehouse](https://github.com/clayy-esc/Philippine-Crop-Production-and-Climate-Risk-Lakehouse)**
-`SQL · Python · PySpark · Databricks · ETL · Medallion Architecture · Data Visualization · Machine Learning`
 
-- A Databricks ETL pipeline built on the medallion architecture with Unity Catalog that transforms raw crop and climate data into machine learning forecasts and delivers insights through an integrated dashboard.
+<kbd>SQL</kbd> <kbd>Python</kbd> <kbd>PySpark</kbd> <kbd>Databricks</kbd> <kbd>ETL</kbd> <kbd>Medallion Architecture</kbd> <kbd>Data Visualization</kbd> <kbd>Machine Learning</kbd>
+
+<p align="justify">
+A Databricks ETL pipeline built on the medallion architecture with Unity Catalog that transforms raw crop and climate data into machine learning forecasts and delivers insights through an integrated dashboard.
+</p>
 
 </td>
 </tr>
@@ -119,72 +112,89 @@ Computer Science graduate specializing in data analytics, web development, cloud
 
 <table width="100%">
 <tr>
-<td width="6" bgcolor="#39D353">&nbsp;</td>
-<td width="100%" valign="top">
+<td colspan="2" valign="top">
 
-![PROJECT 01](https://img.shields.io/badge/PROJECT-01-39D353?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=120&section=header&text=PROJECT%2001&fontSize=30&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[MediaScopePH: Entity-Level Framing of News Coverage on the West Philippine Sea Dispute](https://github.com/clayy-esc/Entity-Level-Framing-of-News-Coverage-on-the-West-Philippine-Sea-Dispute)**
-`React · Vite · TailwindCSS · Vercel · Render · Neon PostgreSQL · HuggingFace`
+
+<kbd>React</kbd> <kbd>Vite</kbd> <kbd>TailwindCSS</kbd> <kbd>Vercel</kbd> <kbd>Render</kbd> <kbd>Neon PostgreSQL</kbd> <kbd>HuggingFace</kbd>
+
+<div align="justify">
 
 - Developed a web-based dashboard to analyze framing patterns across local and international news outlets, facilitating comparative analysis of entity portrayal across sources.
 - Integrated a pre-trained NER and cloud-hosted transformer models to perform entity-level framing predictions, enabling real-time classification and automated entity selection.
 - Deployed the application across a distributed cloud stack to manage hosting and database, ensuring reliable public access and persistent storage of analysis results.
 
+</div>
+
 </td>
 </tr>
-<tr><td colspan="2" height="8"></td></tr>
 <tr>
-<td width="6" bgcolor="#39D353">&nbsp;</td>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
-![PROJECT 02](https://img.shields.io/badge/PROJECT-02-39D353?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Power BI: Employee Attrition & HR Analytics Dashboard](https://github.com/clayy-esc/Employee-Attrition-and-HR-Analytics-Dashboard)**
-`Google BigQuery · SQL · Power BI · DAX`
+
+<kbd>Google BigQuery</kbd> <kbd>SQL</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd>
+
+<div align="justify">
 
 - Created a 5-page Power BI dashboard connected to BigQuery to track attrition across 5,000 employees, surfacing an 18% overall attrition rate, peaking at 24% in Customer Support.
 - Developed 16 DAX measures to transform raw HR data into actionable KPIs, highlighting a 1.3 higher burnout score and a 0.5 wider promotional gap among departing employees.
 
-</td>
-</tr>
-<tr><td colspan="2" height="8"></td></tr>
-<tr>
-<td width="6" bgcolor="#39D353">&nbsp;</td>
-<td width="100%" valign="top">
+</div>
 
-![PROJECT 03](https://img.shields.io/badge/PROJECT-03-39D353?style=flat-square&labelColor=0A140A)
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2003&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Music Listener Segmentation: Behavioral Clustering](https://github.com/clayy-esc/Music-Listener-Segmentation-using-Behavioral-Clustering)**
-`Kaggle · Scikit-Learn · Python · Pandas · NumPy · Matplotlib · Seaborn`
+
+<kbd>Kaggle</kbd> <kbd>Scikit-Learn</kbd> <kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Seaborn</kbd>
+
+<div align="justify">
 
 - Built a K-Means model to analyze 4,000 listener records for behavior-based personas, delivering 6 interpretable segments validated as free from demographic bias.
 - Engineered a feature pipeline to resolve a 0.98 multicollinearity issue and outlier splits, producing a production-ready pipeline for real-time persona scoring.
 
+</div>
+
 </td>
 </tr>
-<tr><td colspan="2" height="8"></td></tr>
 <tr>
-<td width="6" bgcolor="#39D353">&nbsp;</td>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
-![PROJECT 04](https://img.shields.io/badge/PROJECT-04-39D353?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2004&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Web Crawling and Scraping with Scrapy: Job Data Extraction from OnlineJobsPH](https://github.com/clayy-esc/Web-Crawling-and-Scraping-with-Scrapy__Job-Data-Extraction-from-OnlineJobsPH)**
-`Python · Scrapy`
+
+<kbd>Python</kbd> <kbd>Scrapy</kbd>
+
+<div align="justify">
 
 - Built an automated Scrapy spider to extract job postings from OnlineJobsPH, structuring the scraped data into clean formats for downstream analysis.
 - Implemented custom item pipelines to clean text and remove duplicate entries, exporting production-ready JSON files for seamless database integration.
 
-</td>
-</tr>
-<tr><td colspan="2" height="8"></td></tr>
-<tr>
-<td width="6" bgcolor="#39D353">&nbsp;</td>
-<td width="100%" valign="top">
+</div>
 
-![PROJECT 05](https://img.shields.io/badge/PROJECT-05-39D353?style=flat-square&labelColor=0A140A)
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Power BI: Pizza Sales Analytics Dashboard](https://github.com/clayy-esc/PowerBI-Pizza-Sales-Analytics-Dashboard)**
-`Power BI · DAX · Power Query`
+
+<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd>
+
+<div align="justify">
 
 - Designed a 3-page Power BI dashboard to track a full year of sales, linking multiple relational tables to build a unified view of daily order metrics.
 - Developed custom DAX measures and a Menu Engineering Matrix to rank top and bottom-selling pizzas, providing clear insights to guide menu updates and promotions.
+
+</div>
 
 </td>
 </tr>
@@ -198,66 +208,83 @@ Computer Science graduate specializing in data analytics, web development, cloud
 
 <table width="100%">
 <tr>
-<td width="6" bgcolor="#4B5563">&nbsp;</td>
-<td width="100%" valign="top">
+<td colspan="2" valign="top">
 
-![EXERCISE 01](https://img.shields.io/badge/EXERCISE-01-8A8A8A?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:4B5563&height=120&section=header&text=EXERCISE%2001&fontSize=30&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Visualizing the History of Nobel Prize Winners](https://github.com/clayy-esc/Visualizing-the-History-of-Nobel-Prize-Winners)**
-`Python · Pandas · NumPy · Matplotlib · Seaborn`
+
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Seaborn</kbd>
+
+<div align="justify">
 
 - Analyzed 122 years of Nobel Prize records to track winner demographics, identifying US-born men as the most common recipients while highlighting historical first figures.
 
+</div>
+
 </td>
 </tr>
-<tr><td colspan="2" height="8"></td></tr>
 <tr>
-<td width="6" bgcolor="#4B5563">&nbsp;</td>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
-![EXERCISE 02](https://img.shields.io/badge/EXERCISE-02-8A8A8A?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:4B5563&height=100&section=header&text=EXERCISE%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Exploring NYC Public School Test Result Scores](https://github.com/clayy-esc/Exploring-NYC-Public-School-Test-Result-Scores)**
-`Python · Pandas · Matplotlib`
+
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd>
+
+<div align="justify">
 
 - Filtered NYC public school data to rank top institutions by total SAT scores, computing standard deviations by borough to pinpoint where educational performance gaps were widest.
 
-</td>
-</tr>
-<tr><td colspan="2" height="8"></td></tr>
-<tr>
-<td width="6" bgcolor="#4B5563">&nbsp;</td>
-<td width="100%" valign="top">
+</div>
 
-![EXERCISE 03](https://img.shields.io/badge/EXERCISE-03-8A8A8A?style=flat-square&labelColor=0A140A)
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:4B5563&height=100&section=header&text=EXERCISE%2003&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Getting a Good Sleep at Night](https://github.com/clayy-esc/Getting-a-Good-Sleep-at-Night)**
-`Python · Pandas · Matplotlib`
+
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd>
+
+<div align="justify">
 
 - Grouped health records for 374 individuals by occupation and BMI to evaluate sleep quality, revealing the top 5 at-risk professions and confirming that insomnia correlates with BMI.
 
+</div>
+
 </td>
 </tr>
-<tr><td colspan="2" height="8"></td></tr>
 <tr>
-<td width="6" bgcolor="#4B5563">&nbsp;</td>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
-![EXERCISE 04](https://img.shields.io/badge/EXERCISE-04-8A8A8A?style=flat-square&labelColor=0A140A)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:4B5563&height=100&section=header&text=EXERCISE%2004&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Investigating Netflix Movies](https://github.com/clayy-esc/Investigating-Netflix-Movies)**
-`Python · Pandas · NumPy · Matplotlib`
+
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd>
+
+<div align="justify">
 
 - Filtered Netflix’s 2000–2010 movie catalog by genre and runtime, determining the most frequent type of movie released on the platform during that decade.
 
-</td>
-</tr>
-<tr><td colspan="2" height="8"></td></tr>
-<tr>
-<td width="6" bgcolor="#4B5563">&nbsp;</td>
-<td width="100%" valign="top">
+</div>
 
-![EXERCISE 05](https://img.shields.io/badge/EXERCISE-05-8A8A8A?style=flat-square&labelColor=0A140A)
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:4B5563&height=100&section=header&text=EXERCISE%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
 **[Uncovering the Oldest Businesses in the World](https://github.com/clayy-esc/Uncovering-Oldest-Businesses-in-the-World)**
-`Python · Pandas`
+
+<kbd>Python</kbd> <kbd>Pandas</kbd>
+
+<div align="justify">
 
 - Merged multiple datasets using inner, outer, left, and right joins to organize historical commerce data, mapping the world's oldest continuously operating businesses by country and industry.
+
+</div>
 
 </td>
 </tr>
@@ -271,7 +298,11 @@ Computer Science graduate specializing in data analytics, web development, cloud
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=clayy-esc&theme=default&hide_border=true&background=0A140A&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=EDEDED&dates=8A8A8A&currStreakNum=EDEDED&sideNums=EDEDED" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=clayy-esc&theme=default&hide_border=true&background=0A140A&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=EDEDED&dates=8A8A8A&currStreakNum=EDEDED&sideNums=EDEDED" alt="GitHub Streak" width="495" height="195"/>
+
+<br>
+
+<img src="https://github.pumbas.net/api/contributions/clayy-esc?colour=39D353&bgColour=0A140A&dotColour=EDEDED&days=30&borderRadius=10" alt="Contribution Graph" width="495" height="195"/>
 
 </div>
 
@@ -283,7 +314,7 @@ Computer Science graduate specializing in data analytics, web development, cloud
 
 <div align="center">
 
-`> "Progress over perfection — every project is a chance to learn, refine, and build something a little better."`
+<b><i>“Progress over perfection - every project is a chance to learn, refine, and build something a little better.”</i></b>
 
 <br><br>
 
