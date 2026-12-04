@@ -27,43 +27,55 @@
 
 <div align="center">
 
-**Languages & Data**
+**Programming**
 <br>
 ![Python](https://img.shields.io/badge/Python-0A140A?style=flat-square&logo=python&logoColor=39D353)
 ![SQL](https://img.shields.io/badge/SQL-0A140A?style=flat-square&logo=mysql&logoColor=39D353)
+![HTML](https://img.shields.io/badge/HTML-0A140A?style=flat-square&logo=html5&logoColor=39D353)
+![CSS](https://img.shields.io/badge/CSS-0A140A?style=flat-square&logo=css3&logoColor=39D353)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A140A?style=flat-square&logo=javascript&logoColor=39D353)
+
+**Frameworks & Libraries**
+<br>
 ![Pandas](https://img.shields.io/badge/Pandas-0A140A?style=flat-square&logo=pandas&logoColor=39D353)
 ![NumPy](https://img.shields.io/badge/NumPy-0A140A?style=flat-square&logo=numpy&logoColor=39D353)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-0A140A?style=flat-square&logo=python&logoColor=39D353)
 ![Seaborn](https://img.shields.io/badge/Seaborn-0A140A?style=flat-square&logo=python&logoColor=39D353)
-![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-0A140A?style=flat-square&logo=scikitlearn&logoColor=39D353)
-
-**Web**
-<br>
-![HTML](https://img.shields.io/badge/HTML-0A140A?style=flat-square&logo=html5&logoColor=39D353)
-![CSS](https://img.shields.io/badge/CSS-0A140A?style=flat-square&logo=css3&logoColor=39D353)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A140A?style=flat-square&logo=javascript&logoColor=39D353)
-![React](https://img.shields.io/badge/React-0A140A?style=flat-square&logo=react&logoColor=39D353)
-![Tailwind](https://img.shields.io/badge/Tailwind-0A140A?style=flat-square&logo=tailwindcss&logoColor=39D353)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0A140A?style=flat-square&logo=scikitlearn&logoColor=39D353)
+![React.js](https://img.shields.io/badge/React.js-0A140A?style=flat-square&logo=react&logoColor=39D353)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0A140A?style=flat-square&logo=tailwindcss&logoColor=39D353)
 ![Flask](https://img.shields.io/badge/Flask-0A140A?style=flat-square&logo=flask&logoColor=39D353)
 
-**Cloud & Data Platforms**
+**Cloud Services**
 <br>
-![BigQuery](https://img.shields.io/badge/Google%20BigQuery-0A140A?style=flat-square&logo=googlecloud&logoColor=39D353)
-![Neon Postgres](https://img.shields.io/badge/Neon%20Postgres-0A140A?style=flat-square&logo=postgresql&logoColor=39D353)
-![Power BI](https://img.shields.io/badge/Power%20BI-0A140A?style=flat-square&logo=powerbi&logoColor=39D353)
 ![AWS](https://img.shields.io/badge/AWS-0A140A?style=flat-square&logo=amazonaws&logoColor=39D353)
-![Docker](https://img.shields.io/badge/Docker-0A140A?style=flat-square&logo=docker&logoColor=39D353)
-
-**Tools & Design**
-<br>
-![GitHub](https://img.shields.io/badge/GitHub-0A140A?style=flat-square&logo=github&logoColor=39D353)
-![Figma](https://img.shields.io/badge/Figma-0A140A?style=flat-square&logo=figma&logoColor=39D353)
-![Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-0A140A?style=flat-square&logo=adobeillustrator&logoColor=39D353)
-![Colab](https://img.shields.io/badge/Google%20Colab-0A140A?style=flat-square&logo=googlecolab&logoColor=39D353)
-![Jupyter](https://img.shields.io/badge/Jupyter-0A140A?style=flat-square&logo=jupyter&logoColor=39D353)
-![Vercel](https://img.shields.io/badge/Vercel-0A140A?style=flat-square&logo=vercel&logoColor=39D353)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0A140A?style=flat-square&logo=microsoftazure&logoColor=39D353)
+![Databricks](https://img.shields.io/badge/Databricks-0A140A?style=flat-square&logo=databricks&logoColor=39D353)
+![MongoDB](https://img.shields.io/badge/MongoDB-0A140A?style=flat-square&logo=mongodb&logoColor=39D353)
+![Neon PostgreSQL](https://img.shields.io/badge/Neon%20PostgreSQL-0A140A?style=flat-square&logo=postgresql&logoColor=39D353)
 ![Render](https://img.shields.io/badge/Render-0A140A?style=flat-square&logo=render&logoColor=39D353)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-0A140A?style=flat-square&logo=huggingface&logoColor=39D353)
+![Vercel](https://img.shields.io/badge/Vercel-0A140A?style=flat-square&logo=vercel&logoColor=39D353)
+
+**Microsoft Tools**
+<br>
+![Excel](https://img.shields.io/badge/Excel-0A140A?style=flat-square&logo=microsoftexcel&logoColor=39D353)
+![OneNote](https://img.shields.io/badge/OneNote-0A140A?style=flat-square&logo=microsoftonenote&logoColor=39D353)
+![Power BI](https://img.shields.io/badge/Power%20BI-0A140A?style=flat-square&logo=powerbi&logoColor=39D353)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-0A140A?style=flat-square&logo=microsoftpowerpoint&logoColor=39D353)
+![Word](https://img.shields.io/badge/Word-0A140A?style=flat-square&logo=microsoftword&logoColor=39D353)
+
+**Others**
+<br>
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-0A140A?style=flat-square&logo=adobeillustrator&logoColor=39D353)
+![Canva](https://img.shields.io/badge/Canva-0A140A?style=flat-square&logo=canva&logoColor=39D353)
+![Figma](https://img.shields.io/badge/Figma-0A140A?style=flat-square&logo=figma&logoColor=39D353)
+![Docker](https://img.shields.io/badge/Docker-0A140A?style=flat-square&logo=docker&logoColor=39D353)
+![GitHub](https://img.shields.io/badge/GitHub-0A140A?style=flat-square&logo=github&logoColor=39D353)
+![JIRA](https://img.shields.io/badge/JIRA-0A140A?style=flat-square&logo=jira&logoColor=39D353)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-0A140A?style=flat-square&logo=googleworkspace&logoColor=39D353)
+![Notion](https://img.shields.io/badge/Notion-0A140A?style=flat-square&logo=notion&logoColor=39D353)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-0A140A?style=flat-square&logo=googlecolab&logoColor=39D353)
+![Jupyter](https://img.shields.io/badge/Jupyter-0A140A?style=flat-square&logo=jupyter&logoColor=39D353)
 
 </div>
 
