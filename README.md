@@ -212,7 +212,7 @@ A Power BI dashboard that helps users understand pizza sales, customer preferenc
 
 <div align="justify">
 
-An analysis of Nobel Prize records from 1901 to 2023, exploring trends in laureate demographics, countries of birth, prize categories, and repeat winners. The project uses data filtering, grouping, and visualizations to summarize historical patterns.
+Analyzed Nobel Prize records from 1901 to 2023 to explore laureate demographics, identify the most common recipient groups, and highlight historic firsts.
 
 </div>
 
@@ -229,7 +229,7 @@ An analysis of Nobel Prize records from 1901 to 2023, exploring trends in laurea
 
 <div align="justify">
 
-An analysis of New York City public school SAT results that compares school performance and highlights differences across boroughs. It calculates combined scores, ranks schools, and uses borough-level averages and standard deviations to examine variation in results.
+Analyzed NYC public school SAT results by ranking schools on total scores and comparing borough-level score variation to identify where performance gaps were widest.
 
 </div>
 
@@ -244,7 +244,7 @@ An analysis of New York City public school SAT results that compares school perf
 
 <div align="justify">
 
-An analysis of sleep and lifestyle records for 374 people, exploring how occupation, stress, and BMI relate to sleep duration, sleep quality, and sleep disorders. The project groups records and compares averages and disorder rates across categories.
+Grouped health records for 374 individuals by occupation and BMI to compare sleep quality, identify at-risk professions, and examine the relationship between insomnia and BMI.
 
 </div>
 
@@ -261,7 +261,7 @@ An analysis of sleep and lifestyle records for 374 people, exploring how occupat
 
 <div align="justify">
 
-An exploration of Netflix movies released between 2000 and 2010, comparing the distribution of genres and runtimes. The project filters the dataset, groups movies by runtime category, and visualizes the results.
+Analyzed Netflix movies from 2000–2010 by genre and runtime to identify the most common types of movies released during the decade.
 
 </div>
 
@@ -276,7 +276,7 @@ An exploration of Netflix movies released between 2000 and 2010, comparing the d
 
 <div align="justify">
 
-An analysis of historical business records that combines business, country, and industry datasets to explore the oldest businesses by region and category. It uses dataset concatenation and different join types, checks for missing records, and compares founding years.
+Joined business datasets with country and industry information to map the world’s oldest continuously operating businesses and compare them by country and category.
 
 </div>
 
