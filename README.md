@@ -134,7 +134,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-A web application that analyzes 7,323 news articles from four local and international outlets to compare how they frame entities involved in the West Philippine Sea dispute. It uses BERT-Large NER for automated entity detection and fine-tuned BERT and RoBERTa models for real-time framing classification, then presents results in interactive visualizations; its distributed cloud stack supports CI/CD and public access to the analysis.
+A web dashboard that compares how four local and international news outlets frame entities across 7,323 West Philippine Sea articles. It integrates named entity recognition and two fine-tuned language models for real-time analysis, with CI/CD-enabled deployment on a distributed cloud stack.
 
 </div>
 
