@@ -218,7 +218,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Analyzed 122 years of Nobel Prize records to track winner demographics, identifying US-born men as the most common recipients while highlighting historical first figures.
+- Analyzed Nobel Prize records from 1901–2023 to explore trends in laureate demographics, countries, and award categories.
 
 </div>
 
@@ -235,7 +235,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Filtered NYC public school data to rank top institutions by total SAT scores, computing standard deviations by borough to pinpoint where educational performance gaps were widest.
+- Compared NYC public school SAT results, ranking top schools and measuring score variation across boroughs.
 
 </div>
 
@@ -250,7 +250,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Grouped health records for 374 individuals by occupation and BMI to evaluate sleep quality, revealing the top 5 at-risk professions and confirming that insomnia correlates with BMI.
+- Explored how occupation and BMI relate to sleep quality and sleep disorders across 374 individuals.
 
 </div>
 
@@ -267,7 +267,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Filtered Netflix’s 2000–2010 movie catalog by genre and runtime, determining the most frequent type of movie released on the platform during that decade.
+- Analyzed Netflix movies from 2000–2010 to compare genre popularity and runtime trends.
 
 </div>
 
@@ -282,7 +282,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Merged multiple datasets using inner, outer, left, and right joins to organize historical commerce data, mapping the world's oldest continuously operating businesses by country and industry.
+- Combined business, country, and category datasets using multiple join types to identify historic businesses and data gaps.
 
 </div>
 
