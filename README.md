@@ -135,7 +135,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
-**[Power BI: Employee Attrition & HR Analytics Dashboard](https://github.com/clayy-esc/Employee-Attrition-and-HR-Analytics-Dashboard)**
+**[Employee Attrition & Workforce Analytics](https://github.com/clayy-esc/Employee-Attrition-and-Workforce-Analytics)**
 
 <kbd>Google BigQuery</kbd> <kbd>SQL</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd>
 
