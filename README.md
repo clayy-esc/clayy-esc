@@ -118,13 +118,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[MediaScopePH: Entity-Level Framing of News Coverage on the West Philippine Sea Dispute](https://github.com/clayy-esc/Entity-Level-Framing-of-News-Coverage-on-the-West-Philippine-Sea-Dispute)**
 
-<kbd>React</kbd> <kbd>Vite</kbd> <kbd>TailwindCSS</kbd> <kbd>Vercel</kbd> <kbd>Render</kbd> <kbd>Neon PostgreSQL</kbd> <kbd>HuggingFace</kbd>
+<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Vite</kbd> <kbd>TailwindCSS</kbd> <kbd>Vercel</kbd> <kbd>Render</kbd> <kbd>Neon PostgreSQL</kbd> <kbd>HuggingFace</kbd>
 
 <div align="justify">
 
-- Developed a web-based dashboard to analyze framing patterns across local and international news outlets, facilitating comparative analysis of entity portrayal across sources.
-- Integrated a pre-trained NER and cloud-hosted transformer models to perform entity-level framing predictions, enabling real-time classification and automated entity selection.
-- Deployed the application across a distributed cloud stack to manage hosting and database, ensuring reliable public access and persistent storage of analysis results.
+A web application that analyzes how news outlets portray entities involved in the West Philippine Sea dispute. It uses named-entity recognition and transformer models to classify framing in news articles, then presents the results in interactive visualizations.
 
 </div>
 
@@ -137,12 +135,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Employee Attrition & Workforce Analytics](https://github.com/clayy-esc/Employee-Attrition-and-Workforce-Analytics)**
 
-<kbd>Google BigQuery</kbd> <kbd>SQL</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd>
+<kbd>Python</kbd> <kbd>PySpark</kbd> <kbd>Databricks</kbd> <kbd>ETL</kbd> <kbd>Medallion Architecture</kbd> <kbd>Data Cleaning</kbd>
 
 <div align="justify">
 
-- Created a 5-page Power BI dashboard connected to BigQuery to track attrition across 5,000 employees, surfacing an 18% overall attrition rate, peaking at 24% in Customer Support.
-- Developed 16 DAX measures to transform raw HR data into actionable KPIs, highlighting a 1.3 higher burnout score and a 0.5 wider promotional gap among departing employees.
+A Databricks data pipeline that prepares employee records for workforce and attrition analysis. It profiles, cleans, and transforms source data through Bronze, Silver, and Gold layers, then creates analytics-ready tables and department and job-role dimensions.
 
 </div>
 
@@ -153,12 +150,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Music Listener Segmentation: Behavioral Clustering](https://github.com/clayy-esc/Music-Listener-Segmentation-using-Behavioral-Clustering)**
 
-<kbd>Kaggle</kbd> <kbd>Scikit-Learn</kbd> <kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Seaborn</kbd>
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Seaborn</kbd> <kbd>Scikit-Learn</kbd> <kbd>K-Means</kbd>
 
 <div align="justify">
 
-- Built a K-Means model to analyze 4,000 listener records for behavior-based personas, delivering 6 interpretable segments validated as free from demographic bias.
-- Engineered a feature pipeline to resolve a 0.98 multicollinearity issue and outlier splits, producing a production-ready pipeline for real-time persona scoring.
+A machine learning project that groups 4,000 music listeners into six behavioral personas based on their listening habits. It applies feature engineering and scaling before clustering, and checks that demographic attributes do not drive the resulting groups.
 
 </div>
 
@@ -171,12 +167,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Web Crawling and Scraping with Scrapy: Job Data Extraction from OnlineJobsPH](https://github.com/clayy-esc/Web-Crawling-and-Scraping-with-Scrapy__Job-Data-Extraction-from-OnlineJobsPH)**
 
-<kbd>Python</kbd> <kbd>Scrapy</kbd>
+<kbd>Python</kbd> <kbd>Scrapy</kbd> <kbd>Web Scraping</kbd> <kbd>JSON</kbd>
 
 <div align="justify">
 
-- Built an automated Scrapy spider to extract job postings from OnlineJobsPH, structuring the scraped data into clean formats for downstream analysis.
-- Implemented custom item pipelines to clean text and remove duplicate entries, exporting production-ready JSON files for seamless database integration.
+A web scraper that collects job listings from OnlineJobsPH and organizes details such as job title and salary into structured data. Custom pipelines clean the extracted records, remove duplicates, and export the results as JSON for further analysis or database use.
 
 </div>
 
@@ -187,12 +182,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Power BI: Pizza Sales Analytics Dashboard](https://github.com/clayy-esc/PowerBI-Pizza-Sales-Analytics-Dashboard)**
 
-<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd>
+<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Data Modeling</kbd>
 
 <div align="justify">
 
-- Designed a 3-page Power BI dashboard to track a full year of sales, linking multiple relational tables to build a unified view of daily order metrics.
-- Developed custom DAX measures and a Menu Engineering Matrix to rank top and bottom-selling pizzas, providing clear insights to guide menu updates and promotions.
+A Power BI dashboard that helps users understand pizza sales, customer preferences, and product performance. It combines related sales tables and uses calculated measures to track revenue, orders, popular products, and menu items that may need promotion or review.
 
 </div>
 
@@ -214,11 +208,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Visualizing the History of Nobel Prize Winners](https://github.com/clayy-esc/Visualizing-the-History-of-Nobel-Prize-Winners)**
 
-<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Seaborn</kbd>
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd> <kbd>Seaborn</kbd> <kbd>Data Visualization</kbd>
 
 <div align="justify">
 
-- Analyzed 122 years of Nobel Prize records to track winner demographics, identifying US-born men as the most common recipients while highlighting historical first figures.
+An analysis of Nobel Prize records from 1901 to 2023, exploring trends in laureate demographics, countries of birth, prize categories, and repeat winners. The project uses data filtering, grouping, and visualizations to summarize historical patterns.
 
 </div>
 
@@ -235,7 +229,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Filtered NYC public school data to rank top institutions by total SAT scores, computing standard deviations by borough to pinpoint where educational performance gaps were widest.
+An analysis of New York City public school SAT results that compares school performance and highlights differences across boroughs. It calculates combined scores, ranks schools, and uses borough-level averages and standard deviations to examine variation in results.
 
 </div>
 
@@ -246,11 +240,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Getting a Good Sleep at Night](https://github.com/clayy-esc/Getting-a-Good-Sleep-at-Night)**
 
-<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd>
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Matplotlib</kbd> 
 
 <div align="justify">
 
-- Grouped health records for 374 individuals by occupation and BMI to evaluate sleep quality, revealing the top 5 at-risk professions and confirming that insomnia correlates with BMI.
+An analysis of sleep and lifestyle records for 374 people, exploring how occupation, stress, and BMI relate to sleep duration, sleep quality, and sleep disorders. The project groups records and compares averages and disorder rates across categories.
 
 </div>
 
@@ -267,7 +261,7 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <div align="justify">
 
-- Filtered Netflix’s 2000–2010 movie catalog by genre and runtime, determining the most frequent type of movie released on the platform during that decade.
+An exploration of Netflix movies released between 2000 and 2010, comparing the distribution of genres and runtimes. The project filters the dataset, groups movies by runtime category, and visualizes the results.
 
 </div>
 
@@ -278,11 +272,11 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 **[Uncovering the Oldest Businesses in the World](https://github.com/clayy-esc/Uncovering-Oldest-Businesses-in-the-World)**
 
-<kbd>Python</kbd> <kbd>Pandas</kbd>
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>Data Cleaning</kbd> <kbd>Dataset Joins</kbd>
 
 <div align="justify">
 
-- Merged multiple datasets using inner, outer, left, and right joins to organize historical commerce data, mapping the world's oldest continuously operating businesses by country and industry.
+An analysis of historical business records that combines business, country, and industry datasets to explore the oldest businesses by region and category. It uses dataset concatenation and different join types, checks for missing records, and compares founding years.
 
 </div>
 
