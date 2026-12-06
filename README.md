@@ -145,7 +145,7 @@ A web dashboard that compares how four local and international news outlets fram
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
-**[Employee Attrition & Workforce Analytics](https://github.com/clayy-esc/Employee-Attrition-and-Workforce-Analytics)**
+**[Employee Attrition & Workforce Analysis Dashboard](https://github.com/clayy-esc/Employee-Attrition-and-Workforce-Analysis-Dashboard)**
 
 <kbd>Python</kbd> <kbd>PySpark</kbd> <kbd>Databricks</kbd> <kbd>ETL</kbd> <kbd>Medallion Architecture</kbd> <kbd>Data Cleaning</kbd>
 
