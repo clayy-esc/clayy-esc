@@ -158,6 +158,23 @@ A Databricks data pipeline that prepares employee records for workforce and attr
 </td>
 <td width="50%" valign="top">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
+**[Power BI: Pizza Sales Analysis Dashboard](https://github.com/clayy-esc/PBI-Pizza-Sales-Analysis-Dashboard)**
+
+<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Data Modeling</kbd>
+
+<div align="justify">
+
+A Power BI dashboard that helps users understand pizza sales, customer preferences, and product performance. It combines related sales tables and uses calculated measures to track revenue, orders, popular products, and menu items that may need promotion or review.
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2003&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Music Listener Segmentation: Behavioral Clustering](https://github.com/clayy-esc/Music-Listener-Segmentation-using-Behavioral-Clustering)**
@@ -171,8 +188,6 @@ A machine learning project that groups 4,000 music listeners into six behavioral
 </div>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2004&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
@@ -184,21 +199,6 @@ A machine learning project that groups 4,000 music listeners into six behavioral
 <div align="justify">
 
 A web scraper that collects job listings from OnlineJobsPH and organizes details such as job title and salary into structured data. Custom pipelines clean the extracted records, remove duplicates, and export the results as JSON for further analysis or database use.
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
-
-**[Power BI: Pizza Sales Analysis Dashboard](https://github.com/clayy-esc/PBI-Pizza-Sales-Analysis-Dashboard)**
-
-<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Data Modeling</kbd>
-
-<div align="justify">
-
-A Power BI dashboard that helps users understand pizza sales, customer preferences, and product performance. It combines related sales tables and uses calculated measures to track revenue, orders, popular products, and menu items that may need promotion or review.
 
 </div>
 
