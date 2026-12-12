@@ -147,11 +147,11 @@ A web dashboard that compares how four local and international news outlets fram
 
 **[Employee Attrition & Workforce Analysis Dashboard](https://github.com/clayy-esc/Employee-Attrition-and-Workforce-Analysis-Dashboard)**
 
-<kbd>Python</kbd> <kbd>PySpark</kbd> <kbd>Databricks</kbd> <kbd>ETL</kbd> <kbd>Medallion Architecture</kbd> <kbd>Data Cleaning</kbd>
+<kbd>Databricks</kbd> <kbd>Python</kbd> <kbd>PySpark</kbd> <kbd>SQL</kbd> <kbd>Power BI</kbd> <kbd>AWS</kbd> <kbd>Data Pipeline</kbd> <kbd>ETL</kbd> <kbd>Unity Catalog</kbd> <kbd>Medallion Architecture</kbd>
 
 <div align="justify">
 
-Currently being updated
+An end-to-end employee attrition and workforce analytics project featuring a Databricks ETL data pipeline and medallion architecture. HR data is ingested from Amazon S3, processed with PySpark and Delta Lake through Unity Catalog, and delivered to a five-page Power BI dashboard using DAX and Power Query.
 
 </div>
 
