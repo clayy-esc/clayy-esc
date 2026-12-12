@@ -151,7 +151,7 @@ A web dashboard that compares how four local and international news outlets fram
 
 <div align="justify">
 
-A Databricks data pipeline that prepares employee records for workforce and attrition analysis. It profiles, cleans, and transforms source data through Bronze, Silver, and Gold layers, then creates analytics-ready tables and department and job-role dimensions.
+Currently being updated
 
 </div>
 
@@ -166,7 +166,7 @@ A Databricks data pipeline that prepares employee records for workforce and attr
 
 <div align="justify">
 
-A Power BI dashboard that helps users understand pizza sales, customer preferences, and product performance. It combines related sales tables and uses calculated measures to track revenue, orders, popular products, and menu items that may need promotion or review.
+Currently being updated
 
 </div>
 
