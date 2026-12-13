@@ -160,7 +160,7 @@ An end-to-end employee attrition and workforce analytics project featuring a Dat
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
-**[Power BI: Pizza Sales Analysis Dashboard](https://github.com/clayy-esc/PBI-Pizza-Sales-Analysis-Dashboard)**
+**[Power BI: Pizza Sales Analysis Dashboard](https://github.com/clayy-esc/Power-BI-Pizza-Sales-Analysis-Dashboard)**
 
 <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Data Modeling</kbd>
 
