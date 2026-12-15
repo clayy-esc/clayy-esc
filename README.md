@@ -162,11 +162,11 @@ An end-to-end employee attrition and workforce analysis project featuring a Data
 
 **[Power BI: Pizza Sales Analysis Dashboard](https://github.com/clayy-esc/Power-BI-Pizza-Sales-Analysis-Dashboard)**
 
-<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Data Modeling</kbd>
+<kbd>Power BI</kbd> <kbd>Power Query</kbd> <kbd>DAX</kbd> <kbd>Data Transformation</kbd> <kbd>Data Modeling</kbd> <kbd>Dashboard Development</kbd>
 
 <div align="justify">
 
-Currently being updated
+Power BI dashboard analyzing 2015 pizza sales, built with Power Query for data transformation, data modeling, and DAX KPIs. Tracks revenue, orders, product performance, and menu optimization across three interactive pages.
 
 </div>
 
