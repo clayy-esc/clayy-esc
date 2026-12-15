@@ -166,7 +166,7 @@ An end-to-end employee attrition and workforce analysis project featuring a Data
 
 <div align="justify">
 
-Power BI dashboard analyzing 2015 pizza sales, built with Power Query for data transformation, data modeling, and DAX KPIs. Tracks revenue, orders, product performance, and menu optimization across three interactive pages.
+Power BI dashboard analyzing 2015 pizza sales across 21,350 orders, built with Power Query for data transformation, data modeling, and DAX KPIs. Tracks revenue, average order value, product performance, and menu optimization to show which pizzas drive sales and which need attention.
 
 </div>
 
