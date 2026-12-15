@@ -93,10 +93,10 @@
 
 **[Lunar: Survey Builder Platform](https://github.com/clayy-esc/Lunar-Platform)**
 
-<kbd>Agentic Development</kbd> <kbd>Vibe Coding</kbd> <kbd>Prompt Engineering</kbd>
+<kbd>Vibe Coded</kbd> <kbd>AI-Assisted Development</kbd> <kbd>Survey Builder</kbd> <kbd>Survey Platform</kbd> <kbd>Workspace</kbd>
 
 <p align="justify">
-A vibe-coded web application for advanced data collection through an interactive survey builder with conditional logic and real-time analytics alongside shareable respondent links.
+Google AI Capstone: Lunar. A vibe-coded web app for teams and individuals to create polished surveys, guide respondents with branching logic, and collect feedback through responsive public links. Customize and preview surveys, then review submissions, explore analytics, and export results in one workspace.
 </p>
 
 </td>
