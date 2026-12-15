@@ -87,22 +87,10 @@
 
 <table width="100%">
 <tr>
+
 <td width="50%" valign="top">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:FFD43B&height=100&section=header&text=ONGOING%2001&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
-
-**[Lunar: Survey Builder Platform](https://github.com/clayy-esc/Lunar-Platform)**
-
-<kbd>Vibe Coded</kbd> <kbd>AI-Assisted Development</kbd> <kbd>Survey Builder</kbd> <kbd>Survey Platform</kbd> <kbd>Workspace</kbd>
-
-<p align="justify">
-Google AI Capstone: Lunar. A vibe-coded web app for teams and individuals to create polished surveys, guide respondents with branching logic, and collect feedback through responsive public links. Customize and preview surveys, then review submissions, explore analytics, and export results in one workspace.
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,100:FFD43B&height=100&section=header&text=ONGOING%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Philippine Crop Production and Climate Risk Lakehouse](https://github.com/clayy-esc/Philippine-Crop-Production-and-Climate-Risk-Lakehouse)**
 
@@ -124,9 +112,9 @@ A Databricks ETL pipeline built on the medallion architecture with Unity Catalog
 
 <table width="100%">
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=120&section=header&text=PROJECT%2001&fontSize=30&fontColor=EDEDED&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2001&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[MediaScopePH: Entity-Level Framing of News Coverage on the West Philippine Sea Dispute](https://github.com/clayy-esc/Entity-Level-Framing-of-News-Coverage-on-the-West-Philippine-Sea-Dispute)**
 
@@ -139,11 +127,24 @@ A web dashboard that compares how four local and international news outlets fram
 </div>
 
 </td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+
+**[Lunar: Survey Builder Platform](https://github.com/clayy-esc/Lunar-Platform)**
+
+<kbd>Vibe Coded</kbd> <kbd>AI-Assisted Development</kbd> <kbd>Survey Builder</kbd> <kbd>Survey Platform</kbd> <kbd>Workspace</kbd>
+
+<p align="justify">
+Google AI Capstone: Lunar. A vibe-coded web app for teams and individuals to create polished surveys, guide respondents with branching logic, and collect feedback through responsive public links. Customize and preview surveys, then review submissions, explore analytics, and export results in one workspace.
+</p>
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2002&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2003&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Employee Attrition & Workforce Analysis Dashboard](https://github.com/clayy-esc/Employee-Attrition-and-Workforce-Analysis-Dashboard)**
 
@@ -158,7 +159,7 @@ An end-to-end employee attrition and workforce analysis project featuring a Data
 </td>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2004&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Power BI: Pizza Sales Analysis Dashboard](https://github.com/clayy-esc/Power-BI-Pizza-Sales-Analysis-Dashboard)**
 
@@ -175,7 +176,7 @@ Power BI dashboard analyzing 2015 pizza sales across 21,350 orders, built with P
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2003&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2005&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Music Listener Segmentation: Behavioral Clustering](https://github.com/clayy-esc/Music-Listener-Segmentation-using-Behavioral-Clustering)**
 
@@ -190,7 +191,7 @@ A machine learning project that groups 4,000 music listeners into six behavioral
 </td>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2004&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A140A,50:0E4429,100:39D353&height=100&section=header&text=PROJECT%2006&fontSize=26&fontColor=EDEDED&animation=twinkling" width="100%"/>
 
 **[Web Crawling and Scraping with Scrapy: Job Data Extraction from OnlineJobsPH](https://github.com/clayy-esc/Web-Crawling-and-Scraping-with-Scrapy__Job-Data-Extraction-from-OnlineJobsPH)**
 
